@@ -4,8 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmallCMS: free collection management for small museums</title>
-<meta name="description" content="SmallCMS is free collection management software for small museums. Catalogue objects, track locations, print labels, run stocktakes and manage loans, on the computers you already have.">
+<meta name="description" content="SmallCMS is free collection management software for small museums, heritage groups and volunteers. Catalogue objects, track locations, print barcode labels, run stocktakes, manage loans and import from Excel, on Mac and Windows. Supports Spectrum procedures and Accreditation.">
 <link rel="icon" href="img/icon-128.png">
+<link rel="canonical" href="https://smallcms.hentys.uk/">
+<meta name="theme-color" content="#1f4a42">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SmallCMS">
+<meta property="og:title" content="SmallCMS: free collection management for small museums">
+<meta property="og:description" content="Free, simple collection management for small museums and volunteers, on Mac and Windows.">
+<meta property="og:url" content="https://smallcms.hentys.uk/">
+<meta property="og:image" content="https://smallcms.hentys.uk/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="img/icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SmallCMS", "url": "https://smallcms.hentys.uk/", "description": "SmallCMS is free collection management software for small museums, heritage groups and volunteers. Catalogue objects, track locations, print barcode labels, run stocktakes, manage loans and import from Excel, on Mac and Windows. Supports Spectrum procedures and Accreditation.", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS, Windows 10, Windows 11", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "image": "https://smallcms.hentys.uk/img/share.jpg", "screenshot": "https://smallcms.hentys.uk/img/dashboard.jpg", "downloadUrl": "https://github.com/7hc5w9yt4r-dev/smallcms/releases/latest", "author": [{"@type": "Person", "name": "Luke Grey"}, {"@type": "Person", "name": "Craig Henty"}], "inLanguage": "en-GB"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is SmallCMS really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The software and every update are free to download and use. If you'd like it on a ready-to-go USB stick, you pay only for the drive and postage."}}, {"@type": "Question", "name": "What computers does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Mac (macOS) and Windows 10 or 11. It can also run straight from a USB stick. No internet connection or server is needed."}}, {"@type": "Question", "name": "Can several people use it at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep the catalogue on a network drive, SharePoint, OneDrive or Google Drive, and several people can work on it at the same time. Each museum's licence covers 2 computers and 2 phones."}}, {"@type": "Question", "name": "Does it help with Spectrum and Museum Accreditation?", "acceptedAnswer": {"@type": "Answer", "text": "SmallCMS records object entry, acquisition, locations and movement, inventory, cataloguing, condition checks, loans, object exit and deaccessioning, and has a documentation plan and data-quality checks, to help you follow the Spectrum procedures and keep the records Accreditation asks for."}}, {"@type": "Question", "name": "Can I bring in my records from a spreadsheet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Import from Excel or CSV with any column names: you choose where each column goes, and SmallCMS checks the data before anything is imported."}}, {"@type": "Question", "name": "Where is my data kept?", "acceptedAnswer": {"@type": "Answer", "text": "In a folder you choose, on your own computer or your own shared drive. Nothing is sent to us, and you can export everything to spreadsheets at any time."}}]}]</script>
+
 <style>
 :root{--green:#1f4a42;--green2:#285a50;--teal:#1d6b78;--gold:#e3b04b;--page:#f4f1ea;--card:#fff;--ink:#22302c;--muted:#5f6b66;--line:#e3ddd1}
 *{box-sizing:border-box}
@@ -58,11 +72,12 @@ ul.ticks li:before{content:"\2713";position:absolute;left:0;top:0;color:#fff;bac
 .dl a.card:hover{border-color:var(--teal)}
 footer{padding:34px 0 50px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
 @media (max-width:860px){.hero .wrap,.split,.grid,.steps,.price{grid-template-columns:1fr}.hero h1{font-size:36px}header.top nav{display:none}}
+details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-details-marker{display:none}details.faq summary h3{display:inline}details.faq summary h3::after{content:" +";color:var(--teal)}details.faq[open] summary h3::after{content:" \2212"}details.faq p{margin-top:10px}.faqs{display:grid;gap:12px;max-width:820px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><img src="img/icon-128.png" alt=""><b>SmallCMS</b>
-<nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#free">Free</a><a href="#download">Download</a><a href="#about">About</a></nav></div></header>
+<nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#free">Free</a><a href="#faq">Questions</a><a href="#download">Download</a><a href="#about">About</a></nav></div></header>
 
 <div class="hero"><div class="wrap">
 <div>
@@ -88,7 +103,11 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:15px;border-top:1px soli
 <div class="card"><div class="ic">7</div><h3>Search everything</h3><p>One search box finds objects, locations, loans and entries as you type. Scan a label into it to jump straight to the record.</p></div>
 <div class="card"><div class="ic">8</div><h3>Work together</h3><p>Keep the catalogue on a network drive, SharePoint, OneDrive or Google Drive, and several people can work at once.</p></div>
 <div class="card"><div class="ic">9</div><h3>Made to fit you</h3><p>Change every list, rename fields, set your own numbering and choose from four colour schemes, without any programming.</p></div>
+<div class="card"><div class="ic">10</div><h3>Acquisitions and care</h3><p>Follow an offer through to a catalogue record. Record condition checks with due dates, treatments and hazard warnings, and deaccession with approval.</p></div>
+<div class="card"><div class="ic">11</div><h3>Reports and forms</h3><p>Accession register, location inventory, missing items and your own reports as PDF or spreadsheet, plus printed entry forms and transfer of title.</p></div>
+<div class="card"><div class="ic">12</div><h3>Bring your records with you</h3><p>Import from Excel or CSV with any column names. Choose where each column goes and SmallCMS checks it all before anything changes.</p></div>
 </div></div></section>
+<p class="sub" style="margin-top:28px">Coming soon: a companion <b>iPhone app</b> to scan labels, photograph objects, move them and run stocktakes in the store, even without signal.</p>
 
 <section style="padding-top:0"><div class="wrap split">
 <img src="img/object-record.jpg" alt="An object record in SmallCMS with its picture, details and movement history">
@@ -135,6 +154,18 @@ footer{padding:34px 0 50px;color:var(--muted);font-size:15px;border-top:1px soli
 </ul></div>
 <img src="img/updates.jpg" alt="The SmallCMS updates screen, where an admin approves a new version">
 </div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions museums ask</h2>
+<p class="sub">If yours isn't here, ask us on GitHub (see below).</p>
+<div class="faqs">
+<details class="card faq"><summary><h3>Is SmallCMS really free?</h3></summary><p>Yes. The software and every update are free to download and use. If you'd like it on a ready-to-go USB stick, you pay only for the drive and postage.</p></details>
+<details class="card faq"><summary><h3>What computers does it run on?</h3></summary><p>Mac (macOS) and Windows 10 or 11. It can also run straight from a USB stick. No internet connection or server is needed.</p></details>
+<details class="card faq"><summary><h3>Can several people use it at once?</h3></summary><p>Yes. Keep the catalogue on a network drive, SharePoint, OneDrive or Google Drive, and several people can work on it at the same time. Each museum's licence covers 2 computers and 2 phones.</p></details>
+<details class="card faq"><summary><h3>Does it help with Spectrum and Museum Accreditation?</h3></summary><p>SmallCMS records object entry, acquisition, locations and movement, inventory, cataloguing, condition checks, loans, object exit and deaccessioning, and has a documentation plan and data-quality checks, to help you follow the Spectrum procedures and keep the records Accreditation asks for.</p></details>
+<details class="card faq"><summary><h3>Can I bring in my records from a spreadsheet?</h3></summary><p>Yes. Import from Excel or CSV with any column names: you choose where each column goes, and SmallCMS checks the data before anything is imported.</p></details>
+<details class="card faq"><summary><h3>Where is my data kept?</h3></summary><p>In a folder you choose, on your own computer or your own shared drive. Nothing is sent to us, and you can export everything to spreadsheets at any time.</p></details>
+</div></div></section>
 
 <section class="band" id="download"><div class="wrap">
 <h2>Get SmallCMS</h2>
