@@ -37,6 +37,7 @@ header.top b{color:#fff;font-size:19px}
 header.top nav{margin-left:auto;display:flex;gap:22px;font-size:15px}
 header.top nav a{color:#e1ece8;text-decoration:none}
 header.top nav a:hover{color:#fff;text-decoration:underline}
+.support{margin-left:18px;padding:6px 14px;border:1.5px solid var(--gold);border-radius:999px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}.support span{color:var(--gold)}.support:hover{background:var(--gold);color:#2b2207}.support:hover span{color:#2b2207}
 .hero{background:linear-gradient(160deg,var(--green) 0%,var(--green2) 70%,#2e5f52 100%);color:#fff;padding:56px 0 64px}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
 .kicker{color:var(--gold);font-weight:650;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 14px}
@@ -74,17 +75,17 @@ ul.ticks li:before{content:"\2713";position:absolute;left:0;top:0;color:#fff;bac
 .price{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .price .card .big{font-size:30px;font-weight:700;color:var(--green);margin:4px 0 6px}
 .dl{display:flex;gap:16px;flex-wrap:wrap}
-.dl a.card{flex:1 1 220px;text-decoration:none;color:var(--ink)}
+.dl .card{flex:1 1 220px;text-decoration:none;color:var(--ink)}
 .dl a.card:hover{border-color:var(--teal)}
 footer{padding:34px 0 50px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
-@media (max-width:860px){.hero .wrap,.split,.grid,.steps,.price{grid-template-columns:1fr}.hero h1{font-size:36px}header.top nav{display:none}.btns .btn{flex:1 1 220px;text-align:center}}
+@media (max-width:860px){.hero .wrap,.split,.grid,.steps,.price{grid-template-columns:1fr}.hero h1{font-size:36px}header.top nav{display:none}.support{margin-left:auto}.btns .btn{flex:1 1 220px;text-align:center}}
 details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-details-marker{display:none}details.faq summary h3{display:inline}details.faq summary h3::after{content:" +";color:var(--teal)}details.faq[open] summary h3::after{content:" \2212"}details.faq p{margin-top:10px}.faqs{display:grid;gap:12px;max-width:820px}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><img src="img/icon-128.png" width="40" height="40" alt=""><b>SmallCMS</b>
-<nav aria-label="Main"><a href="#features">Features</a><a href="#how">How it works</a><a href="#free">Free</a><a href="#guides">Guides</a><a href="#faq">Questions</a><a href="#download">Download</a><a href="#about">About</a></nav></div></header>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#how">How it works</a><a href="#free">Free</a><a href="#faq">Questions</a><a href="#download">Download</a><a href="#about">About</a></nav><a class="support" href="https://www.paypal.me/cplaitch" rel="noopener"><span aria-hidden="true">&#9829;</span> Support us</a></div></header>
 
 <main id="main">
 <div class="hero"><div class="wrap">
@@ -114,8 +115,9 @@ details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-
 <div class="card"><div class="ic">10</div><h3>Acquisitions and care</h3><p>Follow an offer through to a catalogue record. Record condition checks with due dates, treatments and hazard warnings, and deaccession with approval.</p></div>
 <div class="card"><div class="ic">11</div><h3>Reports and forms</h3><p>Accession register, location inventory, missing items and your own reports as PDF or spreadsheet, plus printed entry forms and transfer of title.</p></div>
 <div class="card"><div class="ic">12</div><h3>Bring your records with you</h3><p>Import from Excel or CSV with any column names. Choose where each column goes and SmallCMS checks it all before anything changes.</p></div>
-</div></div></section>
-<p class="sub" style="margin-top:28px">Coming soon: a companion <b>iPhone app</b> to scan labels, photograph objects, move them and run stocktakes in the store, even without signal.</p>
+</div>
+<p class="sub" style="margin:28px auto 0;text-align:center">Coming soon: a companion <b>iPhone app</b> to scan labels, photograph objects, move them and run stocktakes in the store, even without signal.</p>
+</div></section>
 
 <section style="padding-top:0"><div class="wrap split">
 <picture><source type="image/webp" srcset="img/object-record-640.webp 640w, img/object-record.webp 1200w" sizes="(max-width:860px) 100vw, 520px"><img src="img/object-record.jpg" width="1200" height="738" loading="lazy" decoding="async" alt="An object record in SmallCMS with its picture, details and movement history"></picture>
@@ -144,10 +146,10 @@ details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-
 <p class="sub">SmallCMS was created by Luke Grey and Craig Henty for their own museum, and is offered free to help other museums with their documentation.</p>
 <div class="price">
 <div class="card"><h3>The software</h3><div class="big">Free</div><p>Every feature, with no subscription and no adverts. A 30-day trial runs before a licence key is needed.</p></div>
-<div class="card"><h3>Ready-to-go USB stick</h3><div class="big">Cost of the drive</div><p>SmallCMS supplied on a fast USB stick with your licence key. You pay only for the drive and postage. Covers your catalogue on 2 computers and 2 phones.</p></div>
+<div class="card"><h3>Ready-to-go USB stick</h3><div class="big">Cost of the drive</div><p><b>Available soon.</b> SmallCMS supplied on a fast USB stick with your licence key. You pay only for the drive and postage. Covers your catalogue on 2 computers and 2 phones.</p></div>
 <div class="card"><h3>More computers and updates</h3><div class="big">At cost</div><p>Updates are free. If you need more computers, any charge only covers development costs. An admin can retire old computers to free a place.</p></div>
 </div>
-<p class="sub" style="margin-top:28px;text-align:center">If SmallCMS helps your museum and you'd like to give something back, you can make a donation towards the cost of keeping it going. It's entirely optional.</p>
+<p class="sub" style="margin:28px auto 34px;text-align:center">If SmallCMS helps your museum and you'd like to give something back, you can make a donation towards the cost of keeping it going. It's entirely optional.</p>
 <p style="text-align:center"><a class="btn" href="https://www.paypal.me/cplaitch" rel="noopener" style="display:inline-block;padding:12px 22px;border-radius:10px;background:#1c7a50;color:#fff;font-weight:600;text-decoration:none">&#9829; Support SmallCMS with PayPal</a></p>
 </div></section>
 
@@ -163,15 +165,6 @@ details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-
 <picture><source type="image/webp" srcset="img/updates-640.webp 640w, img/updates.webp 1200w" sizes="(max-width:860px) 100vw, 520px"><img src="img/updates.jpg" width="1200" height="738" loading="lazy" decoding="async" alt="The SmallCMS updates screen, where an admin approves a new version"></picture>
 </div></section>
 
-<section class="band" id="guides"><div class="wrap">
-<h2>Guides and news</h2>
-<p class="sub">Practical help for small museums, from people who look after a collection too.</p>
-<div class="grid">
-<a class="card" href="guides/moving-from-spreadsheets.html" style="text-decoration:none;color:inherit"><h3>Moving from spreadsheets</h3><p>Bring your object and location records in from Excel or another system, step by step, without losing anything.</p></a>
-<a class="card" href="guides/spectrum-and-accreditation.html" style="text-decoration:none;color:inherit"><h3>Spectrum and Accreditation</h3><p>The nine Spectrum primary procedures in plain terms, and where each one lives in SmallCMS.</p></a>
-<a class="card" href="news/smallcms-1-5.html" style="text-decoration:none;color:inherit"><h3>News: SmallCMS 1.5</h3><p>Excel import with any column names, phone licences, and an iPhone app on the way.</p></a>
-</div></div></section>
-
 <section id="faq"><div class="wrap">
 <h2>Questions museums ask</h2>
 <p class="sub">If yours isn't here, ask us on GitHub (see below).</p>
@@ -186,10 +179,10 @@ details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-
 
 <section class="band" id="download"><div class="wrap">
 <h2>Get SmallCMS</h2>
-<p class="sub">Download the latest version, or ask for a ready-to-go USB stick.</p>
+<p class="sub">Download the latest version for Mac or Windows.</p>
 <div class="dl">
 <a class="card" href="https://github.com/7hc5w9yt4r-dev/smallcms/releases/latest"><h3>Download for Mac or Windows</h3><p>The latest release: the Mac disk image, the Windows installer and the USB stick versions.</p></a>
-<a class="card" href="https://github.com/7hc5w9yt4r-dev/smallcms/issues/new?title=USB%20stick%20request"><h3>Request a USB stick</h3><p>Tell us your museum's name and how you'd like to receive it. You pay only for the drive and postage.</p></a>
+<div class="card"><h3>USB stick: available soon</h3><p>SmallCMS on a ready-to-go USB stick, with your licence key, will be available soon. You'll pay only for the drive and postage.</p></div>
 <a class="card" href="https://github.com/7hc5w9yt4r-dev/smallcms/issues/new?title=iPhone%20beta%20testing"><h3>iPhone app: beta testing soon</h3><p>The SmallCMS Companion app for iPhone will soon be available for beta testing. Tell us if you'd like to try it.</p></a>
 <a class="card" href="https://github.com/7hc5w9yt4r-dev/smallcms/issues"><h3>Ask a question or report a problem</h3><p>We read every message. Please don't post personal details or anything from your catalogue.</p></a>
 </div></div></section>
