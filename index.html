@@ -75,13 +75,14 @@ ul.ticks li:before{content:"\2713";position:absolute;left:0;top:0;color:#fff;bac
 .price{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .price .card .big{font-size:30px;font-weight:700;color:var(--green);margin:4px 0 6px}
 .badge{display:inline-block;background:rgba(227,176,75,.15);color:var(--gold);border:1px solid rgba(227,176,75,.45);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:650;margin:0 0 14px}
-.plat{display:grid;grid-template-columns:repeat(3,1fr);column-gap:20px;row-gap:0;margin-bottom:16px}
+.plat{display:grid;grid-template-columns:repeat(2,1fr);column-gap:20px;row-gap:0;margin-bottom:16px}
 .pc{background:#fff;color:var(--ink);border-radius:14px;padding:24px;display:flex;flex-direction:column;margin-bottom:20px;box-shadow:0 18px 40px rgba(0,0,0,.22)}
 .pc h3{font-size:24px;margin:0 0 4px;color:var(--ink)}
 .req{color:var(--muted);font-size:15px;margin:0 0 18px}
 .needs{background:#fff6e0;border-left:3px solid var(--gold);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.5;margin:0 0 16px;color:var(--ink)}
 .btn-dl{display:block;text-align:center;padding:13px 18px;border-radius:10px;background:var(--gold);color:#2b2207;font-weight:700;text-decoration:none;font-size:17px}
 .btn-dl:hover{background:#ecc06a}
+.btn-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @supports (grid-template-rows:subgrid){.pc{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.pc .top{align-self:start}.pc .btn-dl{align-self:start}.pc details{align-self:start}}
 .meta{color:var(--muted);font-size:14px;margin:10px 0 14px;text-align:center}
 .pc details{border-top:1px solid var(--line);padding-top:12px;font-size:15px;margin-top:auto}
@@ -92,7 +93,7 @@ ul.ticks li:before{content:"\2713";position:absolute;left:0;top:0;color:#fff;bac
 .dl .card{flex:1 1 220px;text-decoration:none;color:var(--ink)}
 .dl a.card:hover{border-color:var(--teal)}
 footer{padding:34px 0 50px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
-@media (max-width:860px){.hero .wrap,.split,.grid,.steps,.price,.plat{grid-template-columns:1fr}.hero h1{font-size:36px}header.top nav{display:none}.support{margin-left:auto}.btns .btn{flex:1 1 220px;text-align:center}}
+@media (max-width:860px){.hero .wrap,.split,.grid,.steps,.price,.plat{grid-template-columns:1fr}.hero h1{font-size:36px}header.top nav{display:none}.support{margin-left:auto}.btn-pair{grid-template-columns:1fr}.btns .btn{flex:1 1 220px;text-align:center}}
 details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-details-marker{display:none}details.faq summary h3{display:inline}details.faq summary h3::after{content:" +";color:var(--teal)}details.faq[open] summary h3::after{content:" \2212"}details.faq p{margin-top:10px}.faqs{display:grid;gap:12px;max-width:820px}
 </style>
 </head>
@@ -232,10 +233,23 @@ details.faq summary{cursor:pointer;list-style:none}details.faq summary::-webkit-
 <li>Updates come through TestFlight. Turn on <b>Automatic Updates</b> there to get each new beta.</li>
 </ol></details>
 </article>
+<article class="pc">
+<div class="top"><h3>USB stick</h3>
+<p class="req">Mac or Windows &middot; runs from the stick, nothing to install</p></div>
+<div class="btn-pair"><a class="btn-dl" href="https://github.com/7hc5w9yt4r-dev/smallcms/releases/download/v1.5.0/SmallCMS-USB-mac.zip">USB for Mac</a><a class="btn-dl" href="https://github.com/7hc5w9yt4r-dev/smallcms/releases/download/v1.5.0/SmallCMS-USB-windows.zip">USB for Windows</a></div>
+<div><p class="meta">Version 1.5.0 &middot; zip files &middot; Mac 29 MB &middot; Windows 34 MB</p>
+<p class="needs"><b>Want a stick ready to go?</b> SmallCMS on a ready-to-go USB stick, with your licence key, is available soon. You'll pay only for the drive and postage.</p></div>
+<details><summary>How to install</summary><ol>
+<li>Format the USB stick as <b>exFAT</b> so both Macs and Windows PCs can use it.</li>
+<li>Download the zip for the kind of computer you'll use (you can put both on the same stick), and unzip it onto the stick. Keep the <b>SmallCMS Data</b> folder next to the program.</li>
+<li><b>Mac:</b> double-click SmallCMS. The first time on each Mac, right-click it and choose <b>Open</b>, then <b>Open</b> again. The Mac version needs an Apple silicon Mac (M1 or newer).</li>
+<li><b>Windows:</b> double-click <b>Start SmallCMS (Windows)</b>. If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>When SmallCMS asks where the catalogue lives, choose <b>This USB stick</b> to carry it with you, or a shared folder so colleagues can work at the same time. Close SmallCMS before removing the stick.</li>
+</ol></details>
+</article>
 </div>
-<p class="more">Want to run it from a USB stick, or need an older version? See <a href="https://github.com/7hc5w9yt4r-dev/smallcms/releases">all releases</a>.</p>
+<p class="more">Need an older version? See <a href="https://github.com/7hc5w9yt4r-dev/smallcms/releases">all releases</a>.</p>
 <div class="dl">
-<div class="card"><h3>USB stick: available soon</h3><p>SmallCMS on a ready-to-go USB stick, with your licence key, will be available soon. You'll pay only for the drive and postage.</p></div>
 <a class="card" href="https://github.com/7hc5w9yt4r-dev/smallcms/issues"><h3>Ask a question or report a problem</h3><p>We read every message. Please don't post personal details or anything from your catalogue.</p></a>
 </div></div></section>
 
